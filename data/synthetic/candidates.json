@@ -1,0 +1,2102 @@
+[
+    {
+        "candidate_id": "CAND-001",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-002",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python , NodeJS, React",
+        "resume_text": "Candidate has 0 years of experience and skills in python , NodeJS, React."
+    },
+    {
+        "candidate_id": "CAND-003",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-004",
+        "city": "Faisalabad",
+        "years_exp": 4,
+        "raw_skills": "React, JavaScript",
+        "resume_text": "Candidate has 4 years of experience and skills in React, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-005",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "C++, Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in C++, Node.js."
+    },
+    {
+        "candidate_id": "CAND-006",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": "Java, NodeJS, FastAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in Java, NodeJS, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-007",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "FASTAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-008",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 6 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-009",
+        "city": "Faisalabad",
+        "years_exp": 4,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 4 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-010",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-011",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Node.js, Deep Learning, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js, Deep Learning, machine learning."
+    },
+    {
+        "candidate_id": "CAND-012",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 5 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-013",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "machine learning, SQL, FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in machine learning, SQL, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-014",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-015",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": "python , machine learning, SQL",
+        "resume_text": "Candidate has 3 years of experience and skills in python , machine learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-016",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "JavaScript, Java",
+        "resume_text": "Candidate has 2 years of experience and skills in JavaScript, Java."
+    },
+    {
+        "candidate_id": "CAND-017",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "python , NodeJS, React, JavaScript",
+        "resume_text": "Candidate has 4 years of experience and skills in python , NodeJS, React, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-018",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 5 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-019",
+        "city": "Multan",
+        "years_exp": 9,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 9 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-020",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "Deep Learning, JavaScript, python ",
+        "resume_text": "Candidate has 2 years of experience and skills in Deep Learning, JavaScript, python ."
+    },
+    {
+        "candidate_id": "CAND-021",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-022",
+        "city": "Faisalabad",
+        "years_exp": 1,
+        "raw_skills": "NodeJS, Node.js",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS, Node.js."
+    },
+    {
+        "candidate_id": "CAND-023",
+        "city": "Faisalabad",
+        "years_exp": 15,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 15 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-024",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "SQL, FASTAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-025",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 5 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-026",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "FastAPI, machine learning",
+        "resume_text": "Candidate has 3 years of experience and skills in FastAPI, machine learning."
+    },
+    {
+        "candidate_id": "CAND-027",
+        "city": "Multan",
+        "years_exp": 4,
+        "raw_skills": "React, Python",
+        "resume_text": "Candidate has 4 years of experience and skills in React, Python."
+    },
+    {
+        "candidate_id": "CAND-028",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "React, FASTAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in React, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-029",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-030",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "NodeJS, Machine Learning, React, Java",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS, Machine Learning, React, Java."
+    },
+    {
+        "candidate_id": "CAND-031",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "Machine Learning, python , React",
+        "resume_text": "Candidate has 3 years of experience and skills in Machine Learning, python , React."
+    },
+    {
+        "candidate_id": "CAND-032",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 2 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-033",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "Node.js, Deep Learning, C++, Python",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js, Deep Learning, C++, Python."
+    },
+    {
+        "candidate_id": "CAND-034",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "machine learning, FASTAPI, Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in machine learning, FASTAPI, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-035",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "SQL, machine learning, NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in SQL, machine learning, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-036",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "React, FASTAPI, Java, NodeJS",
+        "resume_text": "Candidate has 3 years of experience and skills in React, FASTAPI, Java, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-037",
+        "city": "Faisalabad",
+        "years_exp": 7,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 7 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-038",
+        "city": "Multan",
+        "years_exp": 4,
+        "raw_skills": "React, FASTAPI, NodeJS, JavaScript",
+        "resume_text": "Candidate has 4 years of experience and skills in React, FASTAPI, NodeJS, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-039",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "python , Deep Learning, C++, React",
+        "resume_text": "Candidate has 1 years of experience and skills in python , Deep Learning, C++, React."
+    },
+    {
+        "candidate_id": "CAND-040",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-041",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-042",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 7 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-043",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "Machine Learning, python ",
+        "resume_text": "Candidate has 2 years of experience and skills in Machine Learning, python ."
+    },
+    {
+        "candidate_id": "CAND-044",
+        "city": "Faisalabad",
+        "years_exp": 3,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 3 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-045",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "FASTAPI, FastAPI, JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in FASTAPI, FastAPI, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-046",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-047",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "python , SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in python , SQL."
+    },
+    {
+        "candidate_id": "CAND-048",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "SQL, JavaScript, FASTAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, JavaScript, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-049",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-050",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "SQL, C++, React",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, C++, React."
+    },
+    {
+        "candidate_id": "CAND-051",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "SQL, FASTAPI, JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, FASTAPI, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-052",
+        "city": "Multan",
+        "years_exp": 8,
+        "raw_skills": "machine learning, FastAPI",
+        "resume_text": "Candidate has 8 years of experience and skills in machine learning, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-053",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-054",
+        "city": "Multan",
+        "years_exp": 11,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 11 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-055",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "C++, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in C++, Java."
+    },
+    {
+        "candidate_id": "CAND-056",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": "Node.js, NodeJS, React, Python",
+        "resume_text": "Candidate has 4 years of experience and skills in Node.js, NodeJS, React, Python."
+    },
+    {
+        "candidate_id": "CAND-057",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 2 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-058",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 0 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-059",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 3 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-060",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "Node.js, JavaScript",
+        "resume_text": "Candidate has 3 years of experience and skills in Node.js, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-061",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "FastAPI, python ",
+        "resume_text": "Candidate has 3 years of experience and skills in FastAPI, python ."
+    },
+    {
+        "candidate_id": "CAND-062",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-063",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-064",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "FASTAPI, SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in FASTAPI, SQL."
+    },
+    {
+        "candidate_id": "CAND-065",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "SQL, machine learning, React, JavaScript",
+        "resume_text": "Candidate has 2 years of experience and skills in SQL, machine learning, React, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-066",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "SQL, JavaScript, Deep Learning, Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, JavaScript, Deep Learning, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-067",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "Node.js, FASTAPI, python ",
+        "resume_text": "Candidate has 2 years of experience and skills in Node.js, FASTAPI, python ."
+    },
+    {
+        "candidate_id": "CAND-068",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 0 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-069",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 4 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-070",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-071",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 6 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-072",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "machine learning, Python",
+        "resume_text": "Candidate has 0 years of experience and skills in machine learning, Python."
+    },
+    {
+        "candidate_id": "CAND-073",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "Python, machine learning, Deep Learning",
+        "resume_text": "Candidate has 5 years of experience and skills in Python, machine learning, Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-074",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 2 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-075",
+        "city": "Multan",
+        "years_exp": 10,
+        "raw_skills": "SQL, machine learning",
+        "resume_text": "Candidate has 10 years of experience and skills in SQL, machine learning."
+    },
+    {
+        "candidate_id": "CAND-076",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "machine learning, Deep Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in machine learning, Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-077",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "Python, Machine Learning",
+        "resume_text": "Candidate has 1 years of experience and skills in Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-078",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "JavaScript, python , machine learning",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript, python , machine learning."
+    },
+    {
+        "candidate_id": "CAND-079",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "machine learning, FastAPI, Node.js",
+        "resume_text": "Candidate has 4 years of experience and skills in machine learning, FastAPI, Node.js."
+    },
+    {
+        "candidate_id": "CAND-080",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": "FASTAPI, machine learning, Java",
+        "resume_text": "Candidate has 7 years of experience and skills in FASTAPI, machine learning, Java."
+    },
+    {
+        "candidate_id": "CAND-081",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 5 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-082",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "machine learning, NodeJS, JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in machine learning, NodeJS, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-083",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 7 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-084",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 1 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-085",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 0 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-086",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 12 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-087",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 1 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-088",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 0 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-089",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-090",
+        "city": "Faisalabad",
+        "years_exp": 1,
+        "raw_skills": "NodeJS, FASTAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-091",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "SQL, FastAPI, Node.js, JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, FastAPI, Node.js, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-092",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "FASTAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-093",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 10 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-094",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "python , SQL",
+        "resume_text": "Candidate has 4 years of experience and skills in python , SQL."
+    },
+    {
+        "candidate_id": "CAND-095",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "python , FastAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in python , FastAPI."
+    },
+    {
+        "candidate_id": "CAND-096",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": "JavaScript, FastAPI",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-097",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "Java, Node.js",
+        "resume_text": "Candidate has 2 years of experience and skills in Java, Node.js."
+    },
+    {
+        "candidate_id": "CAND-098",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Python, Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-099",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "Node.js, python , Deep Learning",
+        "resume_text": "Candidate has 2 years of experience and skills in Node.js, python , Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-100",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "React, C++",
+        "resume_text": "Candidate has 5 years of experience and skills in React, C++."
+    },
+    {
+        "candidate_id": "CAND-101",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "Machine Learning, React",
+        "resume_text": "Candidate has 3 years of experience and skills in Machine Learning, React."
+    },
+    {
+        "candidate_id": "CAND-102",
+        "city": "Faisalabad",
+        "years_exp": 11,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 11 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-103",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "JavaScript, FASTAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in JavaScript, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-104",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 3 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-105",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "python , Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in python , Node.js."
+    },
+    {
+        "candidate_id": "CAND-106",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "JavaScript, Java",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript, Java."
+    },
+    {
+        "candidate_id": "CAND-107",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "machine learning, FASTAPI, SQL",
+        "resume_text": "Candidate has 5 years of experience and skills in machine learning, FASTAPI, SQL."
+    },
+    {
+        "candidate_id": "CAND-108",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-109",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "machine learning, SQL",
+        "resume_text": "Candidate has 2 years of experience and skills in machine learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-110",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "React, Node.js",
+        "resume_text": "Candidate has 1 years of experience and skills in React, Node.js."
+    },
+    {
+        "candidate_id": "CAND-111",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "NodeJS, React",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS, React."
+    },
+    {
+        "candidate_id": "CAND-112",
+        "city": "Faisalabad",
+        "years_exp": 7,
+        "raw_skills": "Java, NodeJS",
+        "resume_text": "Candidate has 7 years of experience and skills in Java, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-113",
+        "city": "Multan",
+        "years_exp": 6,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 6 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-114",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "React, C++, python ",
+        "resume_text": "Candidate has 0 years of experience and skills in React, C++, python ."
+    },
+    {
+        "candidate_id": "CAND-115",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-116",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 0 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-117",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-118",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-119",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "JavaScript, FastAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in JavaScript, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-120",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "Python, FASTAPI, Node.js, FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in Python, FASTAPI, Node.js, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-121",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 6 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-122",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "NodeJS, React",
+        "resume_text": "Candidate has 5 years of experience and skills in NodeJS, React."
+    },
+    {
+        "candidate_id": "CAND-123",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "Machine Learning, FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in Machine Learning, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-124",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 5 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-125",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Java, Node.js, React",
+        "resume_text": "Candidate has 0 years of experience and skills in Java, Node.js, React."
+    },
+    {
+        "candidate_id": "CAND-126",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "python , Python",
+        "resume_text": "Candidate has 0 years of experience and skills in python , Python."
+    },
+    {
+        "candidate_id": "CAND-127",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 0 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-128",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 2 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-129",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "FastAPI, Machine Learning, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in FastAPI, Machine Learning, machine learning."
+    },
+    {
+        "candidate_id": "CAND-130",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "NodeJS, React",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS, React."
+    },
+    {
+        "candidate_id": "CAND-131",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 5 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-132",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "JavaScript, machine learning, Python",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript, machine learning, Python."
+    },
+    {
+        "candidate_id": "CAND-133",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 0 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-134",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "Machine Learning, FASTAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in Machine Learning, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-135",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "NodeJS, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS, machine learning."
+    },
+    {
+        "candidate_id": "CAND-136",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "SQL, Node.js, Python, Machine Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in SQL, Node.js, Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-137",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-138",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "python , JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in python , JavaScript."
+    },
+    {
+        "candidate_id": "CAND-139",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": "Node.js, FASTAPI, SQL",
+        "resume_text": "Candidate has 5 years of experience and skills in Node.js, FASTAPI, SQL."
+    },
+    {
+        "candidate_id": "CAND-140",
+        "city": "Faisalabad",
+        "years_exp": 3,
+        "raw_skills": "Deep Learning, React, FastAPI",
+        "resume_text": "Candidate has 3 years of experience and skills in Deep Learning, React, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-141",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": "Deep Learning, Python",
+        "resume_text": "Candidate has 6 years of experience and skills in Deep Learning, Python."
+    },
+    {
+        "candidate_id": "CAND-142",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-143",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "FastAPI, Java, NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in FastAPI, Java, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-144",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "React, FASTAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in React, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-145",
+        "city": "Multan",
+        "years_exp": 6,
+        "raw_skills": "Node.js, Machine Learning, Deep Learning",
+        "resume_text": "Candidate has 6 years of experience and skills in Node.js, Machine Learning, Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-146",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 0 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-147",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "python , FastAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in python , FastAPI."
+    },
+    {
+        "candidate_id": "CAND-148",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "Java, C++, JavaScript",
+        "resume_text": "Candidate has 1 years of experience and skills in Java, C++, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-149",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 4 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-150",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "React, JavaScript",
+        "resume_text": "Candidate has 0 years of experience and skills in React, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-151",
+        "city": "Multan",
+        "years_exp": 4,
+        "raw_skills": "FASTAPI, JavaScript",
+        "resume_text": "Candidate has 4 years of experience and skills in FASTAPI, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-152",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Python, SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in Python, SQL."
+    },
+    {
+        "candidate_id": "CAND-153",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "Machine Learning, python ",
+        "resume_text": "Candidate has 3 years of experience and skills in Machine Learning, python ."
+    },
+    {
+        "candidate_id": "CAND-154",
+        "city": "Multan",
+        "years_exp": 15,
+        "raw_skills": "Deep Learning, FastAPI",
+        "resume_text": "Candidate has 15 years of experience and skills in Deep Learning, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-155",
+        "city": "Faisalabad",
+        "years_exp": 1,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-156",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 4 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-157",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 11 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-158",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-159",
+        "city": "Faisalabad",
+        "years_exp": 6,
+        "raw_skills": "React, Node.js, Machine Learning, SQL",
+        "resume_text": "Candidate has 6 years of experience and skills in React, Node.js, Machine Learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-160",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-161",
+        "city": "Faisalabad",
+        "years_exp": 13,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 13 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-162",
+        "city": "Faisalabad",
+        "years_exp": 3,
+        "raw_skills": "Java",
+        "resume_text": "Candidate has 3 years of experience and skills in Java."
+    },
+    {
+        "candidate_id": "CAND-163",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 2 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-164",
+        "city": "Multan",
+        "years_exp": 12,
+        "raw_skills": "Deep Learning, Java",
+        "resume_text": "Candidate has 12 years of experience and skills in Deep Learning, Java."
+    },
+    {
+        "candidate_id": "CAND-165",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "C++, SQL, FASTAPI, FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in C++, SQL, FASTAPI, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-166",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "Python, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Python, Java."
+    },
+    {
+        "candidate_id": "CAND-167",
+        "city": "Faisalabad",
+        "years_exp": 5,
+        "raw_skills": "SQL, JavaScript, machine learning, React",
+        "resume_text": "Candidate has 5 years of experience and skills in SQL, JavaScript, machine learning, React."
+    },
+    {
+        "candidate_id": "CAND-168",
+        "city": "Faisalabad",
+        "years_exp": 5,
+        "raw_skills": "Node.js, JavaScript",
+        "resume_text": "Candidate has 5 years of experience and skills in Node.js, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-169",
+        "city": "Multan",
+        "years_exp": 7,
+        "raw_skills": "C++, Machine Learning",
+        "resume_text": "Candidate has 7 years of experience and skills in C++, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-170",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-171",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "JavaScript, python , machine learning, Machine Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript, python , machine learning, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-172",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 0 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-173",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "NodeJS, Node.js",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS, Node.js."
+    },
+    {
+        "candidate_id": "CAND-174",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-175",
+        "city": "Multan",
+        "years_exp": 9,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 9 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-176",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "JavaScript, FastAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in JavaScript, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-177",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning, Java."
+    },
+    {
+        "candidate_id": "CAND-178",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": "Node.js, NodeJS, machine learning",
+        "resume_text": "Candidate has 9 years of experience and skills in Node.js, NodeJS, machine learning."
+    },
+    {
+        "candidate_id": "CAND-179",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-180",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "React, machine learning, C++, NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in React, machine learning, C++, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-181",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "NodeJS, Deep Learning, Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS, Deep Learning, Node.js."
+    },
+    {
+        "candidate_id": "CAND-182",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 6 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-183",
+        "city": "Faisalabad",
+        "years_exp": 3,
+        "raw_skills": "Python, FASTAPI",
+        "resume_text": "Candidate has 3 years of experience and skills in Python, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-184",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "FASTAPI, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in FASTAPI, machine learning."
+    },
+    {
+        "candidate_id": "CAND-185",
+        "city": "Faisalabad",
+        "years_exp": 15,
+        "raw_skills": "Machine Learning, Java",
+        "resume_text": "Candidate has 15 years of experience and skills in Machine Learning, Java."
+    },
+    {
+        "candidate_id": "CAND-186",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "C++, SQL",
+        "resume_text": "Candidate has 2 years of experience and skills in C++, SQL."
+    },
+    {
+        "candidate_id": "CAND-187",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 0 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-188",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-189",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "React, Python, C++",
+        "resume_text": "Candidate has 0 years of experience and skills in React, Python, C++."
+    },
+    {
+        "candidate_id": "CAND-190",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "FASTAPI",
+        "resume_text": "Candidate has 1 years of experience and skills in FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-191",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "Python, python , React",
+        "resume_text": "Candidate has 2 years of experience and skills in Python, python , React."
+    },
+    {
+        "candidate_id": "CAND-192",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-193",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "FASTAPI, Python",
+        "resume_text": "Candidate has 0 years of experience and skills in FASTAPI, Python."
+    },
+    {
+        "candidate_id": "CAND-194",
+        "city": "Faisalabad",
+        "years_exp": 1,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 1 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-195",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 3 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-196",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "Machine Learning, React, Python",
+        "resume_text": "Candidate has 2 years of experience and skills in Machine Learning, React, Python."
+    },
+    {
+        "candidate_id": "CAND-197",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 9 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-198",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "python , Java, C++, Machine Learning",
+        "resume_text": "Candidate has 2 years of experience and skills in python , Java, C++, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-199",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "C++, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in C++, machine learning."
+    },
+    {
+        "candidate_id": "CAND-200",
+        "city": "Faisalabad",
+        "years_exp": 9,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 9 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-201",
+        "city": "Faisalabad",
+        "years_exp": 5,
+        "raw_skills": "Java, SQL, Machine Learning",
+        "resume_text": "Candidate has 5 years of experience and skills in Java, SQL, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-202",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "FASTAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-203",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 6 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-204",
+        "city": "Faisalabad",
+        "years_exp": 2,
+        "raw_skills": "C++, Java, machine learning, React",
+        "resume_text": "Candidate has 2 years of experience and skills in C++, Java, machine learning, React."
+    },
+    {
+        "candidate_id": "CAND-205",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "React, FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in React, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-206",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "NodeJS, JavaScript, Node.js",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS, JavaScript, Node.js."
+    },
+    {
+        "candidate_id": "CAND-207",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-208",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 5 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-209",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "Python, Java",
+        "resume_text": "Candidate has 2 years of experience and skills in Python, Java."
+    },
+    {
+        "candidate_id": "CAND-210",
+        "city": "Faisalabad",
+        "years_exp": 7,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 7 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-211",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 0 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-212",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python , Java",
+        "resume_text": "Candidate has 0 years of experience and skills in python , Java."
+    },
+    {
+        "candidate_id": "CAND-213",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-214",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": "machine learning, python , React",
+        "resume_text": "Candidate has 1 years of experience and skills in machine learning, python , React."
+    },
+    {
+        "candidate_id": "CAND-215",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": "FASTAPI, C++",
+        "resume_text": "Candidate has 7 years of experience and skills in FASTAPI, C++."
+    },
+    {
+        "candidate_id": "CAND-216",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": "JavaScript, python ",
+        "resume_text": "Candidate has 4 years of experience and skills in JavaScript, python ."
+    },
+    {
+        "candidate_id": "CAND-217",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": "NodeJS, SQL, FastAPI, FASTAPI",
+        "resume_text": "Candidate has 5 years of experience and skills in NodeJS, SQL, FastAPI, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-218",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": "NodeJS, Machine Learning",
+        "resume_text": "Candidate has 8 years of experience and skills in NodeJS, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-219",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 0 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-220",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": "JavaScript, React",
+        "resume_text": "Candidate has 1 years of experience and skills in JavaScript, React."
+    },
+    {
+        "candidate_id": "CAND-221",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 3 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-222",
+        "city": "Multan",
+        "years_exp": 9,
+        "raw_skills": "JavaScript, C++",
+        "resume_text": "Candidate has 9 years of experience and skills in JavaScript, C++."
+    },
+    {
+        "candidate_id": "CAND-223",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 0 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-224",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": "FASTAPI, C++",
+        "resume_text": "Candidate has 8 years of experience and skills in FASTAPI, C++."
+    },
+    {
+        "candidate_id": "CAND-225",
+        "city": "Faisalabad",
+        "years_exp": 10,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 10 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-226",
+        "city": "Faisalabad",
+        "years_exp": 4,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 4 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-227",
+        "city": "Multan",
+        "years_exp": 0,
+        "raw_skills": "JavaScript, FastAPI, C++",
+        "resume_text": "Candidate has 0 years of experience and skills in JavaScript, FastAPI, C++."
+    },
+    {
+        "candidate_id": "CAND-228",
+        "city": "Multan",
+        "years_exp": 15,
+        "raw_skills": "Node.js, Machine Learning",
+        "resume_text": "Candidate has 15 years of experience and skills in Node.js, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-229",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 3 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-230",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 4 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-231",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "NodeJS, C++, Machine Learning, JavaScript",
+        "resume_text": "Candidate has 3 years of experience and skills in NodeJS, C++, Machine Learning, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-232",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 3 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-233",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "python , machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in python , machine learning."
+    },
+    {
+        "candidate_id": "CAND-234",
+        "city": "Multan",
+        "years_exp": 4,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 4 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-235",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "Deep Learning, NodeJS, FastAPI, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Deep Learning, NodeJS, FastAPI, Java."
+    },
+    {
+        "candidate_id": "CAND-236",
+        "city": "Faisalabad",
+        "years_exp": 9,
+        "raw_skills": "Deep Learning, React, FASTAPI",
+        "resume_text": "Candidate has 9 years of experience and skills in Deep Learning, React, FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-237",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 10 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-238",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "Deep Learning, FASTAPI, SQL",
+        "resume_text": "Candidate has 2 years of experience and skills in Deep Learning, FASTAPI, SQL."
+    },
+    {
+        "candidate_id": "CAND-239",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": "JavaScript",
+        "resume_text": "Candidate has 7 years of experience and skills in JavaScript."
+    },
+    {
+        "candidate_id": "CAND-240",
+        "city": "Multan",
+        "years_exp": 5,
+        "raw_skills": "FASTAPI, React, Deep Learning, SQL",
+        "resume_text": "Candidate has 5 years of experience and skills in FASTAPI, React, Deep Learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-241",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 2 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-242",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": "machine learning, python ",
+        "resume_text": "Candidate has 10 years of experience and skills in machine learning, python ."
+    },
+    {
+        "candidate_id": "CAND-243",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "C++, Python",
+        "resume_text": "Candidate has 3 years of experience and skills in C++, Python."
+    },
+    {
+        "candidate_id": "CAND-244",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-245",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "C++, NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in C++, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-246",
+        "city": "Multan",
+        "years_exp": 10,
+        "raw_skills": "Python",
+        "resume_text": "Candidate has 10 years of experience and skills in Python."
+    },
+    {
+        "candidate_id": "CAND-247",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "SQL, machine learning, JavaScript, React",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL, machine learning, JavaScript, React."
+    },
+    {
+        "candidate_id": "CAND-248",
+        "city": "Multan",
+        "years_exp": 4,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 4 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-249",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "NodeJS, machine learning",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS, machine learning."
+    },
+    {
+        "candidate_id": "CAND-250",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "machine learning, C++",
+        "resume_text": "Candidate has 3 years of experience and skills in machine learning, C++."
+    },
+    {
+        "candidate_id": "CAND-251",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-252",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "machine learning, Deep Learning, SQL, python ",
+        "resume_text": "Candidate has 1 years of experience and skills in machine learning, Deep Learning, SQL, python ."
+    },
+    {
+        "candidate_id": "CAND-253",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-254",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "machine learning, C++, SQL, python ",
+        "resume_text": "Candidate has 0 years of experience and skills in machine learning, C++, SQL, python ."
+    },
+    {
+        "candidate_id": "CAND-255",
+        "city": "Faisalabad",
+        "years_exp": 14,
+        "raw_skills": "Python, FASTAPI, Deep Learning, JavaScript",
+        "resume_text": "Candidate has 14 years of experience and skills in Python, FASTAPI, Deep Learning, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-256",
+        "city": "Faisalabad",
+        "years_exp": 5,
+        "raw_skills": "machine learning",
+        "resume_text": "Candidate has 5 years of experience and skills in machine learning."
+    },
+    {
+        "candidate_id": "CAND-257",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": "machine learning, JavaScript",
+        "resume_text": "Candidate has 1 years of experience and skills in machine learning, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-258",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": "Node.js, Python, Machine Learning",
+        "resume_text": "Candidate has 6 years of experience and skills in Node.js, Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-259",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "React, Machine Learning, Java, SQL",
+        "resume_text": "Candidate has 3 years of experience and skills in React, Machine Learning, Java, SQL."
+    },
+    {
+        "candidate_id": "CAND-260",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 5 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-261",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Python, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Python, Java."
+    },
+    {
+        "candidate_id": "CAND-262",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "React, SQL, NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in React, SQL, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-263",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "React, Node.js, SQL",
+        "resume_text": "Candidate has 1 years of experience and skills in React, Node.js, SQL."
+    },
+    {
+        "candidate_id": "CAND-264",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Python, NodeJS, python , React",
+        "resume_text": "Candidate has 0 years of experience and skills in Python, NodeJS, python , React."
+    },
+    {
+        "candidate_id": "CAND-265",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 6 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-266",
+        "city": "Multan",
+        "years_exp": 9,
+        "raw_skills": "C++, NodeJS",
+        "resume_text": "Candidate has 9 years of experience and skills in C++, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-267",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "Deep Learning, Node.js, Java",
+        "resume_text": "Candidate has 0 years of experience and skills in Deep Learning, Node.js, Java."
+    },
+    {
+        "candidate_id": "CAND-268",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "Node.js, React",
+        "resume_text": "Candidate has 4 years of experience and skills in Node.js, React."
+    },
+    {
+        "candidate_id": "CAND-269",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "React, Machine Learning, C++, machine learning",
+        "resume_text": "Candidate has 3 years of experience and skills in React, Machine Learning, C++, machine learning."
+    },
+    {
+        "candidate_id": "CAND-270",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": "SQL, python , FASTAPI",
+        "resume_text": "Candidate has 7 years of experience and skills in SQL, python , FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-271",
+        "city": "Faisalabad",
+        "years_exp": 7,
+        "raw_skills": "JavaScript, FastAPI, C++",
+        "resume_text": "Candidate has 7 years of experience and skills in JavaScript, FastAPI, C++."
+    },
+    {
+        "candidate_id": "CAND-272",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "C++",
+        "resume_text": "Candidate has 1 years of experience and skills in C++."
+    },
+    {
+        "candidate_id": "CAND-273",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "Deep Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-274",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": "python , C++, SQL, NodeJS",
+        "resume_text": "Candidate has 6 years of experience and skills in python , C++, SQL, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-275",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": "NodeJS, machine learning",
+        "resume_text": "Candidate has 1 years of experience and skills in NodeJS, machine learning."
+    },
+    {
+        "candidate_id": "CAND-276",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": "Node.js, React",
+        "resume_text": "Candidate has 2 years of experience and skills in Node.js, React."
+    },
+    {
+        "candidate_id": "CAND-277",
+        "city": "Lahore",
+        "years_exp": 10,
+        "raw_skills": "machine learning, python ",
+        "resume_text": "Candidate has 10 years of experience and skills in machine learning, python ."
+    },
+    {
+        "candidate_id": "CAND-278",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "NodeJS, Python, Machine Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in NodeJS, Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-279",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 0 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-280",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 1 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-281",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "FASTAPI",
+        "resume_text": "Candidate has 0 years of experience and skills in FASTAPI."
+    },
+    {
+        "candidate_id": "CAND-282",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": "machine learning, React, Node.js",
+        "resume_text": "Candidate has 3 years of experience and skills in machine learning, React, Node.js."
+    },
+    {
+        "candidate_id": "CAND-283",
+        "city": "Faisalabad",
+        "years_exp": 6,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 6 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-284",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": "Machine Learning",
+        "resume_text": "Candidate has 4 years of experience and skills in Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-285",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": "Deep Learning, Python, Java, NodeJS",
+        "resume_text": "Candidate has 2 years of experience and skills in Deep Learning, Python, Java, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-286",
+        "city": "Multan",
+        "years_exp": 3,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 3 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-287",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "React",
+        "resume_text": "Candidate has 0 years of experience and skills in React."
+    },
+    {
+        "candidate_id": "CAND-288",
+        "city": "Multan",
+        "years_exp": 1,
+        "raw_skills": "Java, Deep Learning",
+        "resume_text": "Candidate has 1 years of experience and skills in Java, Deep Learning."
+    },
+    {
+        "candidate_id": "CAND-289",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": "Node.js, machine learning, SQL",
+        "resume_text": "Candidate has 7 years of experience and skills in Node.js, machine learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-290",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Node.js",
+        "resume_text": "Candidate has 0 years of experience and skills in Node.js."
+    },
+    {
+        "candidate_id": "CAND-291",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": "python ",
+        "resume_text": "Candidate has 1 years of experience and skills in python ."
+    },
+    {
+        "candidate_id": "CAND-292",
+        "city": "Faisalabad",
+        "years_exp": 4,
+        "raw_skills": "Machine Learning, JavaScript",
+        "resume_text": "Candidate has 4 years of experience and skills in Machine Learning, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-293",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in SQL."
+    },
+    {
+        "candidate_id": "CAND-294",
+        "city": "Faisalabad",
+        "years_exp": 0,
+        "raw_skills": "python , Machine Learning",
+        "resume_text": "Candidate has 0 years of experience and skills in python , Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-295",
+        "city": "Multan",
+        "years_exp": 10,
+        "raw_skills": "Python, machine learning, JavaScript, Machine Learning",
+        "resume_text": "Candidate has 10 years of experience and skills in Python, machine learning, JavaScript, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-296",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": "Machine Learning, Deep Learning, SQL",
+        "resume_text": "Candidate has 0 years of experience and skills in Machine Learning, Deep Learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-297",
+        "city": "Multan",
+        "years_exp": 2,
+        "raw_skills": "FastAPI",
+        "resume_text": "Candidate has 2 years of experience and skills in FastAPI."
+    },
+    {
+        "candidate_id": "CAND-298",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": "machine learning, python ",
+        "resume_text": "Candidate has 5 years of experience and skills in machine learning, python ."
+    },
+    {
+        "candidate_id": "CAND-299",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": "NodeJS",
+        "resume_text": "Candidate has 0 years of experience and skills in NodeJS."
+    },
+    {
+        "candidate_id": "CAND-300",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": "SQL, Deep Learning",
+        "resume_text": "Candidate has 3 years of experience and skills in SQL, Deep Learning."
+    }
+]

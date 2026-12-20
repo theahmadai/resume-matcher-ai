@@ -1,0 +1,844 @@
+[
+    {
+        "job_id": "JOB-001",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Deep Learning",
+            "Machine Learning",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Python",
+            "FASTAPI"
+        ],
+        "created_at": "2026-08-26"
+    },
+    {
+        "job_id": "JOB-002",
+        "title": "Backend Developer",
+        "required_skills": [
+            "FASTAPI",
+            "SQL",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "JavaScript"
+        ],
+        "created_at": "2026-10-19"
+    },
+    {
+        "job_id": "JOB-003",
+        "title": "AI Engineer",
+        "required_skills": [
+            "SQL",
+            "Deep Learning",
+            "React",
+            "Java"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "JavaScript",
+            "Java"
+        ],
+        "created_at": "2026-08-03"
+    },
+    {
+        "job_id": "JOB-004",
+        "title": "Backend Developer",
+        "required_skills": [
+            "SQL",
+            "JavaScript",
+            "Deep Learning",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Java",
+            "JavaScript"
+        ],
+        "created_at": "2026-07-05"
+    },
+    {
+        "job_id": "JOB-005",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Java",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Java",
+            "Deep Learning"
+        ],
+        "created_at": "2026-12-16"
+    },
+    {
+        "job_id": "JOB-006",
+        "title": "AI Engineer",
+        "required_skills": [
+            "React",
+            "FASTAPI",
+            "Deep Learning",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Java",
+            "React"
+        ],
+        "created_at": "2026-07-16"
+    },
+    {
+        "job_id": "JOB-007",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Machine Learning",
+            "Node.js",
+            "React",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "SQL"
+        ],
+        "created_at": "2026-09-15"
+    },
+    {
+        "job_id": "JOB-008",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Python",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Node.js"
+        ],
+        "created_at": "2026-11-20"
+    },
+    {
+        "job_id": "JOB-009",
+        "title": "Backend Developer",
+        "required_skills": [
+            "React",
+            "Python",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "FASTAPI",
+            "Machine Learning"
+        ],
+        "created_at": "2026-10-17"
+    },
+    {
+        "job_id": "JOB-010",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "React",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Java"
+        ],
+        "created_at": "2026-07-08"
+    },
+    {
+        "job_id": "JOB-011",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "React",
+            "Java",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Machine Learning",
+            "Deep Learning"
+        ],
+        "created_at": "2026-10-25"
+    },
+    {
+        "job_id": "JOB-012",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Python",
+            "FASTAPI",
+            "Node.js",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Node.js"
+        ],
+        "created_at": "2026-12-13"
+    },
+    {
+        "job_id": "JOB-013",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Java",
+            "FASTAPI",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Java",
+            "FASTAPI",
+            "Node.js"
+        ],
+        "created_at": "2026-12-23"
+    },
+    {
+        "job_id": "JOB-014",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Java",
+            "SQL",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Deep Learning",
+            "FASTAPI",
+            "Node.js"
+        ],
+        "created_at": "2026-08-22"
+    },
+    {
+        "job_id": "JOB-015",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Node.js",
+            "SQL",
+            "FASTAPI",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "FASTAPI"
+        ],
+        "created_at": "2026-07-12"
+    },
+    {
+        "job_id": "JOB-016",
+        "title": "Data Scientist",
+        "required_skills": [
+            "JavaScript",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "Node.js"
+        ],
+        "created_at": "2026-08-05"
+    },
+    {
+        "job_id": "JOB-017",
+        "title": "Python Developer",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "Java",
+            "Deep Learning"
+        ],
+        "created_at": "2026-08-06"
+    },
+    {
+        "job_id": "JOB-018",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "Java",
+            "React",
+            "Python",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "React"
+        ],
+        "created_at": "2026-11-10"
+    },
+    {
+        "job_id": "JOB-019",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "JavaScript",
+            "Node.js",
+            "Java"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "FASTAPI"
+        ],
+        "created_at": "2026-12-19"
+    },
+    {
+        "job_id": "JOB-020",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Machine Learning",
+            "Deep Learning",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Deep Learning",
+            "Java",
+            "Node.js"
+        ],
+        "created_at": "2026-08-26"
+    },
+    {
+        "job_id": "JOB-021",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Machine Learning",
+            "Python"
+        ],
+        "preferred_skills": [
+            "React",
+            "FASTAPI",
+            "Machine Learning"
+        ],
+        "created_at": "2026-07-23"
+    },
+    {
+        "job_id": "JOB-022",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Machine Learning",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Machine Learning"
+        ],
+        "created_at": "2026-10-17"
+    },
+    {
+        "job_id": "JOB-023",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "SQL",
+            "JavaScript",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "Python"
+        ],
+        "created_at": "2026-10-02"
+    },
+    {
+        "job_id": "JOB-024",
+        "title": "AI Engineer",
+        "required_skills": [
+            "FASTAPI",
+            "JavaScript",
+            "React",
+            "Python"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "Python"
+        ],
+        "created_at": "2026-09-04"
+    },
+    {
+        "job_id": "JOB-025",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "FASTAPI",
+            "Java",
+            "SQL",
+            "Python"
+        ],
+        "preferred_skills": [
+            "React",
+            "Java"
+        ],
+        "created_at": "2026-12-16"
+    },
+    {
+        "job_id": "JOB-026",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Node.js",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Java"
+        ],
+        "created_at": "2026-11-24"
+    },
+    {
+        "job_id": "JOB-027",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Deep Learning",
+            "SQL",
+            "Node.js",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Machine Learning"
+        ],
+        "created_at": "2026-07-02"
+    },
+    {
+        "job_id": "JOB-028",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "React",
+            "SQL",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "Python"
+        ],
+        "created_at": "2026-12-17"
+    },
+    {
+        "job_id": "JOB-029",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Java",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Python",
+            "FASTAPI"
+        ],
+        "created_at": "2026-08-19"
+    },
+    {
+        "job_id": "JOB-030",
+        "title": "AI Engineer",
+        "required_skills": [
+            "SQL",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "Node.js"
+        ],
+        "created_at": "2026-11-17"
+    },
+    {
+        "job_id": "JOB-031",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Python",
+            "Deep Learning",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Deep Learning"
+        ],
+        "created_at": "2026-09-09"
+    },
+    {
+        "job_id": "JOB-032",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "FASTAPI",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "SQL"
+        ],
+        "created_at": "2026-11-24"
+    },
+    {
+        "job_id": "JOB-033",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Python",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "Java",
+            "Deep Learning"
+        ],
+        "created_at": "2026-12-15"
+    },
+    {
+        "job_id": "JOB-034",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Java",
+            "Node.js",
+            "Python"
+        ],
+        "preferred_skills": [
+            "React",
+            "Python",
+            "Java"
+        ],
+        "created_at": "2026-08-02"
+    },
+    {
+        "job_id": "JOB-035",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "FASTAPI",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Deep Learning",
+            "React",
+            "Java"
+        ],
+        "created_at": "2026-07-25"
+    },
+    {
+        "job_id": "JOB-036",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Machine Learning",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "FASTAPI"
+        ],
+        "created_at": "2026-09-04"
+    },
+    {
+        "job_id": "JOB-037",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Deep Learning",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Java",
+            "React"
+        ],
+        "created_at": "2026-12-16"
+    },
+    {
+        "job_id": "JOB-038",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Machine Learning",
+            "SQL",
+            "FASTAPI",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Deep Learning"
+        ],
+        "created_at": "2026-11-27"
+    },
+    {
+        "job_id": "JOB-039",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "Machine Learning",
+            "FASTAPI",
+            "Python",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "Machine Learning",
+            "Node.js"
+        ],
+        "created_at": "2026-10-20"
+    },
+    {
+        "job_id": "JOB-040",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Java",
+            "React",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Python",
+            "FASTAPI"
+        ],
+        "created_at": "2026-11-14"
+    },
+    {
+        "job_id": "JOB-041",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "FASTAPI",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "Java"
+        ],
+        "created_at": "2026-07-05"
+    },
+    {
+        "job_id": "JOB-042",
+        "title": "Backend Developer",
+        "required_skills": [
+            "React",
+            "Python",
+            "SQL",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "FASTAPI"
+        ],
+        "created_at": "2026-09-13"
+    },
+    {
+        "job_id": "JOB-043",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Java",
+            "React"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "React"
+        ],
+        "created_at": "2026-07-19"
+    },
+    {
+        "job_id": "JOB-044",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "FASTAPI",
+            "Deep Learning",
+            "Java",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "SQL"
+        ],
+        "created_at": "2026-07-24"
+    },
+    {
+        "job_id": "JOB-045",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "Node.js",
+            "Deep Learning",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Machine Learning"
+        ],
+        "created_at": "2026-09-23"
+    },
+    {
+        "job_id": "JOB-046",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Machine Learning",
+            "React"
+        ],
+        "preferred_skills": [
+            "SQL"
+        ],
+        "created_at": "2026-08-28"
+    },
+    {
+        "job_id": "JOB-047",
+        "title": "Python Developer",
+        "required_skills": [
+            "Java",
+            "React",
+            "Python"
+        ],
+        "preferred_skills": [
+            "FASTAPI",
+            "Node.js",
+            "React"
+        ],
+        "created_at": "2026-07-18"
+    },
+    {
+        "job_id": "JOB-048",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Machine Learning",
+            "Java",
+            "FASTAPI"
+        ],
+        "preferred_skills": [
+            "Java",
+            "FASTAPI",
+            "Machine Learning"
+        ],
+        "created_at": "2026-08-04"
+    },
+    {
+        "job_id": "JOB-049",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "JavaScript",
+            "React"
+        ],
+        "preferred_skills": [
+            "FASTAPI"
+        ],
+        "created_at": "2026-11-19"
+    },
+    {
+        "job_id": "JOB-050",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Node.js",
+            "Java",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "SQL"
+        ],
+        "created_at": "2026-09-13"
+    },
+    {
+        "job_id": "JOB-051",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "React",
+            "Deep Learning",
+            "Node.js",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Java",
+            "React"
+        ],
+        "created_at": "2026-12-03"
+    },
+    {
+        "job_id": "JOB-052",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Node.js",
+            "FASTAPI",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Java",
+            "Node.js",
+            "JavaScript"
+        ],
+        "created_at": "2026-11-28"
+    },
+    {
+        "job_id": "JOB-053",
+        "title": "Python Developer",
+        "required_skills": [
+            "Node.js",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Java",
+            "Node.js"
+        ],
+        "created_at": "2026-09-23"
+    },
+    {
+        "job_id": "JOB-054",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "Node.js",
+            "Machine Learning",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "Machine Learning"
+        ],
+        "created_at": "2026-08-21"
+    },
+    {
+        "job_id": "JOB-055",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Java",
+            "Machine Learning",
+            "React"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Java",
+            "Machine Learning"
+        ],
+        "created_at": "2026-11-05"
+    },
+    {
+        "job_id": "JOB-056",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "FASTAPI",
+            "Python",
+            "Deep Learning",
+            "React"
+        ],
+        "preferred_skills": [
+            "Python"
+        ],
+        "created_at": "2026-12-25"
+    },
+    {
+        "job_id": "JOB-057",
+        "title": "Backend Developer",
+        "required_skills": [
+            "JavaScript",
+            "Deep Learning",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Python",
+            "React",
+            "FASTAPI"
+        ],
+        "created_at": "2026-11-10"
+    },
+    {
+        "job_id": "JOB-058",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "React",
+            "JavaScript",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "Deep Learning",
+            "Machine Learning",
+            "JavaScript"
+        ],
+        "created_at": "2026-07-23"
+    },
+    {
+        "job_id": "JOB-059",
+        "title": "Python Developer",
+        "required_skills": [
+            "React",
+            "Deep Learning"
+        ],
+        "preferred_skills": [
+            "React",
+            "JavaScript"
+        ],
+        "created_at": "2026-09-20"
+    },
+    {
+        "job_id": "JOB-060",
+        "title": "Machine Learnin Engineer",
+        "required_skills": [
+            "FASTAPI",
+            "Node.js",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "FASTAPI"
+        ],
+        "created_at": "2026-11-18"
+    }
+]
